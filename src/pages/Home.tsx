@@ -10,6 +10,8 @@ import {
 } from '../data/projects'
 
 const SIDE_QUEST_ORDER = [
+  'digital-poetry-scrapbook',
+  'lift-tracker',
   'capital-gang',
   'ringcard',
   'pangu',

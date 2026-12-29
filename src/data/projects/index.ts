@@ -125,6 +125,25 @@ export const projects: ProjectMeta[] = [
     archive: true,
   },
   {
+    slug: 'digital-poetry-scrapbook',
+    title: 'Digital Poetry Scrapbook',
+    path: 'https://digital-poetry-scrapbook.vercel.app/',
+    liveUrl: 'https://digital-poetry-scrapbook.vercel.app/',
+    thumbnail: '/side-quests/digital-poetry-scrapbook.png',
+    blurb: 'Moving pictures typed out in letters, numbers, and ASCII.',
+    lane: 'side-quests',
+  },
+  {
+    slug: 'lift-tracker',
+    title: 'Lift Tracker',
+    path: 'https://dunnhumby-lift-ledger.vercel.app/',
+    liveUrl: 'https://dunnhumby-lift-ledger.vercel.app/',
+    thumbnail: '/side-quests/lift-tracker.png',
+    blurb:
+      'Did the campaign move sales? A dashboard on dunnhumby’s public grocery data.',
+    lane: 'side-quests',
+  },
+  {
     slug: 'capital-gang',
     title: 'Capital Gang',
     path: 'https://capital-gang.vercel.app/',
