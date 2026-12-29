@@ -140,7 +140,7 @@ export const projects: ProjectMeta[] = [
     liveUrl: 'https://dunnhumby-lift-ledger.vercel.app/',
     thumbnail: '/side-quests/lift-tracker.png',
     blurb:
-      'Did the campaign move sales? A dashboard on dunnhumby’s public grocery data.',
+      'Data-dense commerce dashboard design for sales, shoppers, and campaigns.',
     lane: 'side-quests',
   },
   {
