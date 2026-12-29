@@ -11,6 +11,7 @@ Mobile-first portfolio for Po Yen Tseng — interactive home bio + case study pa
 - `/render-studio` — Render Studio
 - `/forma-cloud` — Forma Cloud
 - `/ar-vr` — AR/VR Design
+- `/#side-quests` — Side quests: live side projects, listed in `src/data/projects/index.ts` and ordered in `src/pages/Home.tsx`
 
 Content mirrors [pytseng.com](https://www.pytseng.com/). Each project page includes a mobile TOC sheet + desktop sticky rail.
 
